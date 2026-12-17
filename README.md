@@ -52,7 +52,7 @@ The integrity manifest lists the byte length and SHA256 of every release file ex
 
 ## Product and corrections
 
-Checklist Audit $490. [Every figure comes from the published method, v1.1.](https://broadcastwell.com/methodology)
+[Compare plans](https://broadcastwell.com/pricing) | [Every figure comes from the published method, v1.1.](https://broadcastwell.com/methodology)
 
 Any named company may request one no-cost re-run at index@broadcastwell.com; both results are published.
 
