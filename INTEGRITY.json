@@ -3,7 +3,7 @@
   "created_utc": "2026-10-10T00:11:55.210663+00:00",
   "study_doi": "10.5281/zenodo.23271935",
   "file_count": 16,
-  "total_bytes": 112595529,
+  "total_bytes": 112595781,
   "manifest_exclusion": "INTEGRITY.json itself is not included in its own file hashes.",
   "metadata_revision": {
     "baseline_manifest_sha256": "ed97459da3a726a9587da5d71b2fe4e4899eeb62f587619dca8174164ddc6279",
@@ -79,8 +79,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4384,
-      "sha256": "6af0ceda8c21ae25aa5b8ee37046353b920a11f6b72e71524273d58051827aa7"
+      "bytes": 4636,
+      "sha256": "3d1c1371b2428d0652255b4db12ce9d6ba024b639546aaa2ea958633b62be5c3"
     },
     {
       "path": "research-provenance.json",
