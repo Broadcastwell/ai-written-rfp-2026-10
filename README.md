@@ -12,7 +12,7 @@ Study DOI: [10.5281/zenodo.23271935](https://doi.org/10.5281/zenodo.23271935). [
 
 This metadata update adds the minted study DOI to the report, citation and joined data. The original deposit remains the dated release of record. Every observation table and research figure is unchanged.
 
-Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers ask. No card and no account needed.
+Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers might ask, and you can change each one. No card and no account needed.
 
 ## Read the findings
 
